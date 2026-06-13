@@ -31,7 +31,7 @@ This isn't a wrapper around an LLM API. It's a full RAG pipeline with explicit c
 
 ## Architecture
 
-![Architecture]<img width="609" height="695" alt="image" src="https://github.com/user-attachments/assets/9cdf4d19-5493-45d0-9562-697021c76456" />
+<img width="609" height="695" alt="image" src="https://github.com/user-attachments/assets/9cdf4d19-5493-45d0-9562-697021c76456" />
 
 
 The system is built as a clean RAG pipeline with each stage handling one concern. The vector store sits at the center of the system — every interaction flows either *into* it (embedding new documents) or *out of* it (retrieving relevant chunks at query time). Keeping these two flows clearly separated makes the system easy to debug and easy to extend.
@@ -84,6 +84,4 @@ The system is built as a clean RAG pipeline with each stage handling one concern
 
 ---
 
-## License
 
-MIT
